@@ -1,0 +1,25 @@
+{
+  "worktrees": {},
+  "sessions": {
+    "ses_d85ad95eeffev65o2JI97yxUnW": {
+      "worktreeId": null,
+      "createdAt": "2026-12-15T15:29:11.197Z"
+    },
+    "ses_d85138a9bffeHUV1KGTS5Yp0yl": {
+      "worktreeId": null,
+      "createdAt": "2026-12-15T18:17:26.639Z"
+    },
+    "ses_d84004e1bffePKUR2PfGGEdIg6": {
+      "worktreeId": null,
+      "createdAt": "2026-12-15T23:18:04.526Z"
+    }
+  },
+  "tabOrder": {
+    "local": [
+      "ses_d85e25aa7ffeHIHkUQWYg3tSl7",
+      "ses_d85ad95eeffev65o2JI97yxUnW",
+      "ses_d85138a9bffeHUV1KGTS5Yp0yl",
+      "ses_d84004e1bffePKUR2PfGGEdIg6"
+    ]
+  }
+}
